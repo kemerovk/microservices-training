@@ -41,10 +41,4 @@ public class UserController {
         return ResponseEntity.ok(userService.getCars());
     }
 
-
-    // тут пока нет привязки человека к машине, то есть щас просто чел меняет состояние available, потом система будет работать норм
-    @PostMapping("{id}")
-    public void changeAvailability(@PathVariable Long id) {
-        userService.changeAvailability(id);
-    }
 }
